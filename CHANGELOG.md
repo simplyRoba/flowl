@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.11.1](https://github.com/simplyRoba/flowl/compare/v1.11.0...v1.11.1) (2026-12-09)
+
+
+### Dependencies
+
+* bump @testing-library/user-event from 14.6.8 to 14.6.14 in /ui ([b806662](https://github.com/simplyRoba/flowl/commit/b806662c3bca0499372a108caebc30e2a8342bdd))
+* bump cookie from 0.18.2 to 0.18.3 ([800f290](https://github.com/simplyRoba/flowl/commit/800f290a6d42861a41d5b3fa8a5adde6bf4d330d))
+* bump cross-spawn from 7.0.6 to 7.1.2 in /ui ([fd9f817](https://github.com/simplyRoba/flowl/commit/fd9f8179b3be04f2755a55bb7e7d821728eb92d8))
+* bump globals from 17.13.0 to 17.15.0 in /ui ([3ae6f1f](https://github.com/simplyRoba/flowl/commit/3ae6f1ff278d62508a26b54495893067c85d0b44))
+* bump minimatch from 11.0.9 to 11.0.10 in /ui ([63f3717](https://github.com/simplyRoba/flowl/commit/63f37175aeab9aae127418c77d7794e9f28fc9ee))
+* bump sha2 from 0.11.1 to 0.11.3 ([79eacfc](https://github.com/simplyRoba/flowl/commit/79eacfcfae9dfbb597ac509e0785c52ca97728cf))
+* bump the eslint group across 1 directory with 3 updates ([71391a9](https://github.com/simplyRoba/flowl/commit/71391a9b7e8402930b3c3e749994db803a87d08d))
+* bump url from 2.5.8 to 2.5.9 ([e919ac4](https://github.com/simplyRoba/flowl/commit/e919ac4104fdec9a1a8e96b04894d84367b91712))
+* bump vite from 8.3.4 to 8.4.1 in /ui ([fbfe5e1](https://github.com/simplyRoba/flowl/commit/fbfe5e158142b30d132daa8e36bea1a985ab6045))
+* bump zip from 9.0.0 to 9.4.1 ([4f1c4c3](https://github.com/simplyRoba/flowl/commit/4f1c4c3f7ac3cce7c714284d01e7cd6927ee045f))
+
 ## [1.11.0](https://github.com/simplyRoba/flowl/compare/v1.10.1...v1.11.0) (2026-11-23)
 
 
