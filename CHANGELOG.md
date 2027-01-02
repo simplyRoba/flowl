@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.11.2](https://github.com/simplyRoba/flowl/compare/v1.11.1...v1.11.2) (2027-01-02)
+
+
+### Dependencies
+
+* bump chrono from 0.4.45 to 0.4.46 ([676b867](https://github.com/simplyRoba/flowl/commit/676b867a9540fc95b6626eb0d698a07fcffc271b))
+* bump getrandom from 0.4.3 to 0.4.4 ([8428e11](https://github.com/simplyRoba/flowl/commit/8428e1178c3f152dfc0c884a86fb15895b201925))
+* bump minimatch from 11.0.10 to 11.0.33 in /ui ([fbc8a9e](https://github.com/simplyRoba/flowl/commit/fbc8a9ede1a99bdb1455ae0dd2ee257acbed7bcb))
+* bump prettier from 3.10.1 to 3.10.2 in /ui in the prettier group ([1be6f3c](https://github.com/simplyRoba/flowl/commit/1be6f3c6c3b3f13c46b40a88083df98b3b31ac16))
+* bump the eslint group across 1 directory with 3 updates ([824cf97](https://github.com/simplyRoba/flowl/commit/824cf970e6ecfecf646a93f6b97f3b4066667cee))
+* bump the serde group with 2 updates ([0ddd2c2](https://github.com/simplyRoba/flowl/commit/0ddd2c22dec7876c38f3a913f05d543bf8b31b6f))
+* bump the svelte group across 1 directory with 6 updates ([be983cf](https://github.com/simplyRoba/flowl/commit/be983cf01c95189d60aa0f8e0ba4648c4ffb9fa0))
+* bump tokio from 1.54.1 to 1.54.2 in the tokio group ([2bfc438](https://github.com/simplyRoba/flowl/commit/2bfc43868a91f7d9c0af605386014d8195215e70))
+* bump tracing-subscriber ([84e33b6](https://github.com/simplyRoba/flowl/commit/84e33b6a84b1e89d01bc17b0f8e2974e424175f2))
+* bump vite from 8.4.1 to 8.4.6 in /ui ([24d0a88](https://github.com/simplyRoba/flowl/commit/24d0a8817579218e297601ec9c8d763e15171b66))
+
 ## [1.11.1](https://github.com/simplyRoba/flowl/compare/v1.11.0...v1.11.1) (2026-12-09)
 
 
